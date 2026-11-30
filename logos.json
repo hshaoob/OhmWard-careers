@@ -349,6 +349,11 @@
 "LLNL": "https://www.google.com/s2/favicons?domain=llnl.com&sz=128",
 "Lam Research": "https://www.google.com/s2/favicons?domain=lamresearch.com&sz=128",
 "Laminar": "https://www.google.com/s2/favicons?domain=laminarsecurity.com&sz=128",
+"Lattice Semiconductor": {
+"h": 40,
+"u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Lattice_Semiconductor_logo.png/250px-Lattice_Semiconductor_logo.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"w": 250
+},
 "Lawrence Livermore National Laboratory (LLNL)": "https://avatars.githubusercontent.com/u/5921419?v=4&s=128",
 "Leggett & Platt": "https://www.google.com/s2/favicons?domain=leggett.com&sz=128",
 "Legrand": "https://www.google.com/s2/favicons?domain=legrand.us&sz=128",
@@ -409,6 +414,11 @@
 "National Laboratory of the Rockies": "",
 "Neuralink": "https://www.google.com/s2/favicons?domain=neuralink.com&sz=128",
 "NeuroSpark": "https://www.google.com/s2/favicons?domain=neurospark.co.nz&sz=128",
+"NextEra Energy": {
+"h": 111,
+"u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/NextEra_Energy_logo_%281%29.svg/250px-NextEra_Energy_logo_%281%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+"w": 250
+},
 "Niagara Bottling": "https://www.niagarawater.com/wp-content/themes/jointswp-css-2022/assets/images/favicon.png?v=2",
 "Nidec": "https://www.google.com/s2/favicons?domain=nidec.com&sz=128",
 "Nightwing Intelligence Solutions": "",
