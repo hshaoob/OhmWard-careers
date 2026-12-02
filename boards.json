@@ -11898,6 +11898,11 @@
 ],
 [
 "oracle",
+"edix.fa.us2.oraclecloud.com",
+"CX_1"
+],
+[
+"oracle",
 "edmn.fa.us2.oraclecloud.com",
 "CX_1"
 ],
@@ -19455,6 +19460,12 @@
 "gartner.wd5.myworkdayjobs.com",
 "gartner",
 "EXT"
+],
+[
+"wd",
+"gcu.wd1.myworkdayjobs.com",
+"gcu",
+"GCEC"
 ],
 [
 "wd",
