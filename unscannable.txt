@@ -2,7 +2,7 @@ Companies with open EE internships whose own career site can't be polled; their 
 EE roles | newest listed on Simplify | company (site)
       29 | Dec 17 02:08 AM        | Tesla (www.tesla.com)
       15 | Dec 16 07:08 PM        | Meta (www.metacareers.com)
-       5 | Dec 16 07:23 PM        | Synopsys (synopsys.avature.net)
+       6 | Dec 17 07:09 PM        | Synopsys (synopsys.avature.net)
        3 | Dec 02 09:48 PM        | North Atlantic Industries (recruiting.paylocity.com)
        2 | Aug 03 06:21 AM        | Nebo (neboagency.applytojob.com)
        2 | Sep 14 05:36 AM        | ABEC (recruiting.paylocity.com)
