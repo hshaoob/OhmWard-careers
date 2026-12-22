@@ -1,6 +1,6 @@
 Companies with open EE internships whose own career site can't be polled; their roles come from Simplify.
 EE roles | newest listed on Simplify | company (site)
-      28 | Dec 21 07:44 PM        | Tesla (www.tesla.com)
+      29 | Dec 22 11:11 PM        | Tesla (www.tesla.com)
       12 | Dec 16 07:08 PM        | Meta (www.metacareers.com)
        4 | Dec 17 07:09 PM        | Synopsys (synopsys.avature.net)
        3 | Dec 17 11:57 PM        | Toshiba America Electronic Components (taec.applytojob.com)
