@@ -120,7 +120,8 @@ function chrome(page) {
       <input type="hidden" name="area" value="${esc(url.get("area") || "all")}">
       <input type="search" name="q" id="q" placeholder="Find PCB design internships in Texas…" aria-label="Search roles" value="${esc(url.get("q") || "")}">
       <button class="go" aria-label="Search">${svg("search")}</button></form>
-    <a class="btn line cta" href="alerts.html">${svg("bell")}<span>Get alerts</span></a></div></header>`);
+    <a class="btn line cta" href="alerts.html">${svg("bell")}<span>Get alerts</span></a></div></header>
+    <p class="hint" style="margin:8px 16px;text-align:center">🚧 Work in progress: this site is still being built, so expect changes and rough edges.</p>`);
   const rail = [["./", "Search", "search", "jobs"], ["jobs.html?area=all&saved=1", "Saved", "star", "saved"],
                 ["alerts.html", "Alerts", "bell", "alerts"], ["about.html", "Why fresh", "clock", "about"]];
   document.querySelector(".shell").insertAdjacentHTML("afterbegin", `<nav class="rail" aria-label="Main">${rail.map(([href, label, ic, key]) =>

@@ -1,5 +1,7 @@
 # Ohmward Careers ⚡
 
+> 🚧 **Work in progress.** Still being built, so expect changes and rough edges.
+
 A job board for **electrical engineering internships, co-ops and new grad roles** that just dropped. Every 15 minutes it checks 5,000+ company career sites directly, keeps only US EE roles that are still open and under 14 days old, and emails subscribers the new ones that match their filters.
 
 Built on [ee-jobscanner](https://github.com/hshaoob/ee-jobscanner): same scanner, now with a website and many subscribers.
