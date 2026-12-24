@@ -1079,7 +1079,8 @@ def main(dry=False):
     SEEN.write_text(json.dumps({u: t for u, t in seen.items() if t >= cutoff}, indent=0))
     known = [n.lower() for n in names.values()] + [j["company"].lower() for j in out]
     MISSING.write_text("".join(f"{f}\n" for f in sorted(favs) if not any(f in k for k in known)))
-    (HERE / "last_run.txt").write_text(f"{stamp} {len(jobs)} matches, {len(out)} live, {len(subs)} subscribers\n")  # keeps the repo active
+    (HERE / "last_run.txt").write_text(f"{stamp} {len(jobs)} matches, {len(out)} live, {len(subs)} subscribers\n"  # keeps the repo active
+                                       + "".join(f"PRIORITY BOARD FAILED {f}\n" for f in failed))  # why, readable without the run log
     notify(subs, out, now)
     if len(failed) > len(priority) // 4 or not jobs:  # make the run fail loudly (GitHub emails you) instead of quietly missing roles
         sys.exit(f"{len(failed)} of {len(priority)} priority boards failed; {len(jobs)} matches")
