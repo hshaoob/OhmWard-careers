@@ -42,6 +42,19 @@ Supabase (free tier)
    | `SUPABASE_SERVICE_KEY` | the **service_role** key (secret: never put it in the website) |
    | `SMTP_PASS` | Resend API key |
    | `MAIL_FROM` | e.g. `Ohmward Careers <alerts@yourdomain.com>` |
+
+   **Using Gmail instead of Resend** (no domain needed; replaces step 3 and the two email secrets above):
+   1. Signed in to the Gmail account that will send the alerts, open [App passwords](https://myaccount.google.com/apppasswords), type `ohmward` and click **Create**. Keep the window open, and never share or screenshot the password. If it leaks, delete it there and create a new one.
+   2. In GitHub, click **New repository secret** for each of these. The names must match exactly:
+
+      | Name | Value |
+      |---|---|
+      | `SMTP_HOST` | `smtp.gmail.com` |
+      | `SMTP_USER` | your Gmail address |
+      | `SMTP_PASS` | the app password |
+      | `MAIL_FROM` | `Ohmward Careers <your Gmail address>` |
+   3. In Supabase, go to **Authentication → Emails → SMTP Settings** and turn on custom SMTP: sender email and username = your Gmail address, sender name `Ohmward Careers`, host `smtp.gmail.com`, port `465`, password = the same app password.
+
 5. **Pages:** Settings → Pages → Deploy from a branch → `main`, folder `/docs`.
 6. **Start it:** Actions → scan → Run workflow. After that, each run starts the next one 15 minutes later.
 
