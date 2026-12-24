@@ -33,6 +33,8 @@ jobs:
         env:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}   # optional: smtp.gmail.com to send from Gmail instead of Resend
+          SMTP_USER: ${{ secrets.SMTP_USER }}   # optional: the Gmail address (with SMTP_PASS = its app password)
           SMTP_PASS: ${{ secrets.SMTP_PASS }}
           MAIL_FROM: ${{ secrets.MAIL_FROM }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}   # higher GitHub API limit for logo lookups
@@ -45,7 +47,9 @@ jobs:
           git diff --cached --quiet || { git commit -qm "scan state"; git pull -q --rebase && git push -q; }
   next:
     needs: scan
-    if: always() && needs.scan.result != 'cancelled' && (needs.scan.result == 'success' || github.triggering_actor == 'github-actions[bot]')   # a backup run chains only if it scanned
+    # start the next run even if this scan failed or timed out (a job timeout shows as "cancelled", but only cancelling the
+    # whole run makes cancelled() true); a run that stepped aside cancelled itself, so it doesn't chain
+    if: ${{ !cancelled() }}
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:

@@ -1,6 +1,6 @@
 // Shared by every page: settings, saved preferences, and the matching rules (same as wants() in jobscan.py).
-const SUPABASE_URL = "";       // Supabase -> Project Settings -> API -> Project URL
-const SUPABASE_ANON_KEY = "";  // the "anon public" key: safe to publish, row security guards the data
+const SUPABASE_URL = "https://dbgenxrqkzmkipayutfm.supabase.co";  // Supabase -> Project Settings -> API -> Project URL
+const SUPABASE_ANON_KEY = "sb_publishable_5X9qDkbslchDMU2IHd9A1g_SDZR98kL";  // the publishable key: safe to publish, row security guards the data
 
 const SECTORS = {
   power: ["Power systems", "Getting electricity safely from power plants and solar farms to your outlet. Think grids, batteries, EV chargers."],

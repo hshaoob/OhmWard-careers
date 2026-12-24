@@ -10,6 +10,9 @@ create table subscribers (
   created_at timestamptz not null default now()
 );
 alter table subscribers enable row level security;
+-- newer projects don't grant table access automatically; row security below still limits people to their own row
+grant select, insert, update, delete on subscribers to authenticated;
+grant all on subscribers to service_role;
 -- Signed-in visitors can see and change only their own row, under their own verified email.
 create policy "own row" on subscribers for all to authenticated
   using (id = auth.uid())
