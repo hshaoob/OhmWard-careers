@@ -1,28 +1,28 @@
-2026-12-26T07:30+00:00 937 matches, 271 live, 1 subscribers
+2026-12-26T07:45+00:00 934 matches, 271 live, 1 subscribers
 PRIORITY BOARD FAILED careers: <HTTPError 422: 'Unprocessable Entity'>
-PRIORITY BOARD FAILED careers.garmin.com: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')
 PRIORITY BOARD FAILED careers-gdms.icims.com: URLError(gaierror(-2, 'Name or service not known'))
+PRIORITY BOARD FAILED careers.amd.com: URLError(TimeoutError('timed out'))
+PRIORITY BOARD FAILED careers.garmin.com: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')
 PRIORITY BOARD FAILED careers.rivian.com: <HTTPError 403: 'Forbidden'>
 PRIORITY BOARD FAILED careers-jobyaviation.icims.com: URLError(gaierror(-2, 'Name or service not known'))
-PRIORITY BOARD FAILED careers.amd.com: URLError(TimeoutError('timed out'))
+PRIORITY BOARD FAILED careers.viasat.com: URLError(TimeoutError('timed out'))
 PRIORITY BOARD FAILED careers.se.com: TimeoutError('The read operation timed out')
 PRIORITY BOARD FAILED jobs.keysight.com: <HTTPError 403: 'Forbidden'>
-PRIORITY BOARD FAILED careers.viasat.com: URLError(TimeoutError('timed out'))
 PRIORITY BOARD FAILED jobs.bmwgroup.com: KeyError('jobSearchResult')
 PRIORITY BOARD FAILED careers.skyworksinc.com: KeyError('jobSearchResult')
-PRIORITY BOARD FAILED insuletcareers: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')
 PRIORITY BOARD FAILED Samsung_Careers: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')
+PRIORITY BOARD FAILED insuletcareers: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')
 PRIORITY BOARD FAILED Careers: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')
-PRIORITY BOARD FAILED jobs: <HTTPError 429: 'Too Many Requests'>
-PRIORITY BOARD FAILED External: <HTTPError 429: 'Too Many Requests'>
-PRIORITY BOARD FAILED MarvellCareers: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')
-PRIORITY BOARD FAILED External: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')
-PRIORITY BOARD FAILED nvidiaexternalcareersite: <HTTPError 429: 'Too Many Requests'>
-PRIORITY BOARD FAILED Northrop_Grumman_External_Site: <HTTPError 429: 'Too Many Requests'>
 PRIORITY BOARD FAILED external_careers: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')
-PRIORITY BOARD FAILED blueorigin: <HTTPError 429: 'Too Many Requests'>
-PRIORITY BOARD FAILED careers_gm: <HTTPError 429: 'Too Many Requests'>
+PRIORITY BOARD FAILED nvidiaexternalcareersite: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')
+PRIORITY BOARD FAILED External: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')
+PRIORITY BOARD FAILED careers_gm: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')
+PRIORITY BOARD FAILED External: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')
+PRIORITY BOARD FAILED blueorigin: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')
+PRIORITY BOARD FAILED MarvellCareers: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')
+PRIORITY BOARD FAILED Northrop_Grumman_External_Site: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')
+PRIORITY BOARD FAILED jobs: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')
 PRIORITY BOARD FAILED EXTERNAL_CAREER_SITE_USA: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')
 PRIORITY BOARD FAILED external: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')
-PRIORITY BOARD FAILED latticesemiconductorscareers: <HTTPError 429: 'Too Many Requests'>
+PRIORITY BOARD FAILED latticesemiconductorscareers: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')
 PRIORITY BOARD FAILED Dexcom: JSONDecodeError('Expecting value: line 1 column 1 (char 0)')
