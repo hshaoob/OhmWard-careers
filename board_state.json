@@ -1,10 +1,10 @@
 {
 "amazon": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "apple": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "ashby|1password": [
@@ -360,7 +360,7 @@ false
 false
 ],
 "ashby|alloyenterprises": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "ashby|alphalifesci": [
@@ -572,7 +572,7 @@ false
 false
 ],
 "ashby|base-power": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "ashby|basecamp-research": [
@@ -632,7 +632,7 @@ false
 false
 ],
 "ashby|blissway": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "ashby|blitzy": [
@@ -804,7 +804,7 @@ false
 false
 ],
 "ashby|clickhouse": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "ashby|clipboard": [
@@ -892,7 +892,7 @@ false
 false
 ],
 "ashby|contoro": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "ashby|conveo": [
@@ -1052,7 +1052,7 @@ false
 false
 ],
 "ashby|dyna-robotics": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "ashby|e-source": [
@@ -2256,7 +2256,7 @@ false
 false
 ],
 "ashby|odys-aviation": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "ashby|odysseyml": [
@@ -2672,7 +2672,7 @@ false
 false
 ],
 "ashby|reflect-orbital": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "ashby|reflexrobotics": [
@@ -2696,7 +2696,7 @@ false
 false
 ],
 "ashby|reliable-robotics": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "ashby|relling": [
@@ -2716,7 +2716,7 @@ false
 false
 ],
 "ashby|rescale": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "ashby|resonance": [
@@ -2880,7 +2880,7 @@ false
 false
 ],
 "ashby|shield": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "ashby|sierra": [
@@ -2916,7 +2916,7 @@ false
 false
 ],
 "ashby|skydio": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "ashby|slingshotai": [
@@ -3012,7 +3012,7 @@ false
 false
 ],
 "ashby|starfish-space-inc": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "ashby|steel": [
@@ -3436,7 +3436,7 @@ false
 false
 ],
 "ashby|withpace": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "ashby|worldengine": [
@@ -3612,7 +3612,7 @@ false
 false
 ],
 "bamboo|canyonaeroconnect": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "bamboo|carfaxcanada": [
@@ -3728,7 +3728,7 @@ false
 false
 ],
 "bamboo|extantaero": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "bamboo|fispan": [
@@ -3824,7 +3824,7 @@ false
 false
 ],
 "bamboo|lunaroutpost": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "bamboo|madisonint": [
@@ -3956,7 +3956,7 @@ true
 false
 ],
 "bamboo|ruekertmielke": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "bamboo|saaz": [
@@ -3988,7 +3988,7 @@ false
 false
 ],
 "bamboo|smule": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "bamboo|sparkthejourney": [
@@ -3996,7 +3996,7 @@ true
 false
 ],
 "bamboo|specteraerospace": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "bamboo|ssicorporate": [
@@ -4104,11 +4104,11 @@ false
 false
 ],
 "bytedance|https://api.lifeattiktok.com/api/v1/public/supplier/search/job/posts|tiktok|https://lifeattiktok.com/search/": [
-"2026-12-26T18:30+00:00",
-false
+"2026-12-26T19:00+00:00",
+true
 ],
 "bytedance|https://jobs.bytedance.com/api/v1/search/job/posts|en|https://jobs.bytedance.com/en/position/": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 false
 ],
 "ef|amdocs.eightfold.ai|amdocs.com": [
@@ -4128,15 +4128,15 @@ false
 false
 ],
 "ef|careers.appliedmaterials.com|appliedmaterials.com": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "ef|careers.lamresearch.com|lamresearch.com": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "ef|careers.qualcomm.com|qualcomm.com": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "ef|eaton.eightfold.ai|eaton.com": [
@@ -4144,11 +4144,11 @@ true
 true
 ],
 "ef|johndeere.eightfold.ai|johndeere.com": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "ef|lamresearch.eightfold.ai|lamresearch.com": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "ef|lockheedmartin.eightfold.ai|lockheedmartin.com": [
@@ -4168,7 +4168,7 @@ false
 false
 ],
 "ef|qualcomm.eightfold.ai|qualcomm.com": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "ef|ralliant.eightfold.ai|ralliant.com": [
@@ -4264,7 +4264,7 @@ false
 false
 ],
 "gh|accuweather": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "gh|acluinternships": [
@@ -4324,7 +4324,7 @@ false
 false
 ],
 "gh|affirm": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "gh|affirmedrxpbc": [
@@ -4456,7 +4456,7 @@ false
 false
 ],
 "gh|andurilindustries": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "gh|anthropic": [
@@ -4588,7 +4588,7 @@ true
 false
 ],
 "gh|astranis": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "gh|astronicscorporation": [
@@ -4620,7 +4620,7 @@ false
 false
 ],
 "gh|atoms": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "gh|attainpartners": [
@@ -4720,7 +4720,7 @@ false
 false
 ],
 "gh|baidu": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "gh|bakerhicks": [
@@ -4776,7 +4776,7 @@ false
 true
 ],
 "gh|bgeinccampus": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "gh|billiontoone": [
@@ -4972,7 +4972,7 @@ false
 false
 ],
 "gh|castelioncorporation": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "gh|catapultsports": [
@@ -4988,7 +4988,7 @@ false
 false
 ],
 "gh|cellsignalingtechnology79": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "gh|celonis": [
@@ -5000,7 +5000,7 @@ false
 false
 ],
 "gh|centerforstrategicandinternationalstudiesinc": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "gh|chanzuckerberginitiative": [
@@ -5204,7 +5204,7 @@ false
 false
 ],
 "gh|cssmerge": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "gh|ctccampusboard": [
@@ -5328,7 +5328,7 @@ false
 true
 ],
 "gh|dmcengineering_campus": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "gh|docugami": [
@@ -5340,7 +5340,7 @@ false
 false
 ],
 "gh|doordashusa": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "gh|dorsia": [
@@ -5404,7 +5404,7 @@ false
 false
 ],
 "gh|earlycareers-px": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "gh|earnin": [
@@ -5424,7 +5424,7 @@ false
 false
 ],
 "gh|echodyneinternships": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "gh|ecjobb": [
@@ -5580,7 +5580,7 @@ false
 false
 ],
 "gh|fairlife": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "gh|familyoffice": [
@@ -5644,7 +5644,7 @@ false
 false
 ],
 "gh|figureai": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "gh|financialtechnologypartners": [
@@ -5696,7 +5696,7 @@ false
 false
 ],
 "gh|formlabs": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "gh|forteracorporation": [
@@ -5812,7 +5812,7 @@ true
 false
 ],
 "gh|geniussports": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "gh|genscript": [
@@ -6096,7 +6096,7 @@ false
 false
 ],
 "gh|iconiqhandshake": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "gh|idme": [
@@ -6284,7 +6284,7 @@ false
 false
 ],
 "gh|jomboymedia": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "gh|judihealth": [
@@ -6424,7 +6424,7 @@ false
 false
 ],
 "gh|lgelectronics": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "gh|lhvuk": [
@@ -6668,7 +6668,7 @@ false
 false
 ],
 "gh|morph": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "gh|morsecorp": [
@@ -6732,7 +6732,7 @@ false
 false
 ],
 "gh|nationallifeinsurancecompany": [
-"2026-12-26T18:45+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "gh|nationalpublicradioinc": [
@@ -6816,7 +6816,7 @@ false
 false
 ],
 "gh|nisc": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "gh|nmi": [
@@ -6852,7 +6852,7 @@ false
 false
 ],
 "gh|nyisocoops": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "gh|nyisointernships": [
@@ -6892,7 +6892,7 @@ false
 false
 ],
 "gh|olsson": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "gh|omadahealth": [
@@ -7048,7 +7048,7 @@ false
 false
 ],
 "gh|pdtpartners": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "gh|peakenergy": [
@@ -7216,7 +7216,7 @@ false
 false
 ],
 "gh|quantiq": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "gh|quantiumgrad": [
@@ -7316,7 +7316,7 @@ false
 false
 ],
 "gh|rendezvousrobotics": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "gh|rexfordindustrial": [
@@ -7368,7 +7368,7 @@ true
 false
 ],
 "gh|rocketlab": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "gh|rocketlawyer": [
@@ -7464,7 +7464,7 @@ false
 false
 ],
 "gh|scoutspace": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "gh|seattlesoundersfc": [
@@ -7496,7 +7496,7 @@ false
 false
 ],
 "gh|sharkninjaoperatingllc": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "gh|sharpelectronics": [
@@ -7736,7 +7736,7 @@ false
 false
 ],
 "gh|stokespacetechnologies": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "gh|strandtherapeutics": [
@@ -7760,7 +7760,7 @@ false
 true
 ],
 "gh|studentprogram": [
-"2026-12-26T18:45+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "gh|studiokraftonboard": [
@@ -7808,7 +7808,7 @@ false
 false
 ],
 "gh|syskahennessy": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "gh|systemstechnologyresearch": [
@@ -7888,7 +7888,7 @@ false
 false
 ],
 "gh|tenstorrentuniversity": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "gh|terranorbitalcorporation": [
@@ -7896,7 +7896,7 @@ true
 false
 ],
 "gh|terrapowerllc": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "gh|testlio": [
@@ -8092,7 +8092,7 @@ false
 false
 ],
 "gh|ultimagenomics": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "gh|umrfventures": [
@@ -8152,7 +8152,7 @@ false
 false
 ],
 "gh|veeamsoftware": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "gh|vegaamericas": [
@@ -8400,7 +8400,7 @@ false
 false
 ],
 "hd|careers.gulfstream.com": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 false
 ],
 "icims|americas-cookmedical.icims.com": [
@@ -10824,7 +10824,7 @@ false
 false
 ],
 "lever|cirrus|api.eu.lever.co": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "lever|civitech": [
@@ -10864,7 +10864,7 @@ false
 false
 ],
 "lever|crestoperations": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "lever|crosscountry-consulting": [
@@ -10900,7 +10900,7 @@ false
 false
 ],
 "lever|diamondfoundry": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "lever|diversified-automation": [
@@ -10984,7 +10984,7 @@ false
 false
 ],
 "lever|espace": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "lever|esrtreit": [
@@ -11004,7 +11004,7 @@ false
 false
 ],
 "lever|extremenetworks": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "lever|fantom-corporation": [
@@ -11016,7 +11016,7 @@ false
 false
 ],
 "lever|field-ai": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "lever|filevine": [
@@ -11220,7 +11220,7 @@ false
 false
 ],
 "lever|kitware": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "lever|kpler": [
@@ -11400,7 +11400,7 @@ false
 false
 ],
 "lever|nuvacore": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "lever|octoenergy": [
@@ -11676,7 +11676,7 @@ false
 false
 ],
 "lever|shieldai": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 false
 ],
 "lever|shopback-2": [
@@ -11708,7 +11708,7 @@ false
 false
 ],
 "lever|solopulseco": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "lever|sonarsource": [
@@ -11768,7 +11768,7 @@ false
 false
 ],
 "lever|sunsrce": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "lever|sunwatercapital": [
@@ -12056,7 +12056,7 @@ false
 false
 ],
 "oracle|cva.fa.us1.oraclecloud.com|CX_3": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "oracle|ebcs.fa.em2.oraclecloud.com|CX_1": [
@@ -12064,7 +12064,7 @@ true
 false
 ],
 "oracle|ebfr.fa.us2.oraclecloud.com|jobs": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "oracle|ebgj.fa.us2.oraclecloud.com|CX_1": [
@@ -12108,7 +12108,7 @@ false
 false
 ],
 "oracle|ecqf.fa.em2.oraclecloud.com|IpsosCareers": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "oracle|ecsr.fa.us2.oraclecloud.com|CX_1": [
@@ -12172,7 +12172,7 @@ false
 false
 ],
 "oracle|eeik.fa.us2.oraclecloud.com|CX_1": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "oracle|eeug.fa.us6.oraclecloud.com|CX": [
@@ -12396,7 +12396,7 @@ false
 false
 ],
 "oracle|emit.fa.ca3.oraclecloud.com|CX_2001": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "oracle|emje.fa.us6.oraclecloud.com|CX_1001": [
@@ -12540,7 +12540,7 @@ false
 false
 ],
 "oracle|fa-esbv-saasfaprod1.fa.ocs.oraclecloud.com|CX_1": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "oracle|fa-esgu-saasfaprod1.fa.ocs.oraclecloud.com|CX_1": [
@@ -12556,7 +12556,7 @@ false
 false
 ],
 "oracle|fa-etbx-saasfaprod1.fa.ocs.oraclecloud.com|nfcu": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "oracle|fa-etgw-saasfaprod1.fa.ocs.oraclecloud.com|CX_1": [
@@ -12564,7 +12564,7 @@ true
 false
 ],
 "oracle|fa-etjd-saasfaprod1.fa.ocs.oraclecloud.com|FirstEnergyCareers": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "oracle|fa-etnb-saasfaprod1.fa.ocs.oraclecloud.com|CX_1001": [
@@ -12612,7 +12612,7 @@ false
 false
 ],
 "oracle|fa-evfm-saasfaprod1.fa.ocs.oraclecloud.com|CX_1029": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "oracle|fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com|CX_1": [
@@ -12784,7 +12784,7 @@ false
 false
 ],
 "oracle|hdhl.fa.us6.oraclecloud.com|CX_1": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "oracle|hdid.fa.us2.oraclecloud.com|CX_1": [
@@ -12792,7 +12792,7 @@ true
 false
 ],
 "oracle|hdjq.fa.us2.oraclecloud.com|CX_1": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "oracle|hdks.fa.ca2.oraclecloud.com|CX_1": [
@@ -12800,7 +12800,7 @@ true
 false
 ],
 "oracle|hdnn.fa.us6.oraclecloud.com|CX": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "oracle|hdow.fa.us6.oraclecloud.com|CX_1001": [
@@ -12824,11 +12824,11 @@ false
 false
 ],
 "oracle|hdsn.fa.us6.oraclecloud.com|CX_1": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "oracle|iadugs.fa.ocs.oraclecloud.com|CX_1001": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "oracle|iawmqy.fa.ocs.oraclecloud.com|careers": [
@@ -12852,7 +12852,7 @@ false
 false
 ],
 "oracle|ibqbjb.fa.ocs.oraclecloud.com|Honeywell": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "oracle|ibwujb.fa.ocs.oraclecloud.com|CX_1001": [
@@ -12864,7 +12864,7 @@ false
 false
 ],
 "oracle|icfcjb.fa.ocs.oraclecloud.com|Aerospace": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "oracle|jpmc.fa.oraclecloud.com|CX_1001": [
@@ -12900,7 +12900,7 @@ false
 false
 ],
 "phenom|careers.honda.com/us/en": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "phenom|careers.hpe.com/us/en": [
@@ -12908,7 +12908,7 @@ true
 true
 ],
 "phenom|careers.itw.com/global/en": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "phenom|careers.molsoncoors.com/global/en": [
@@ -12944,11 +12944,11 @@ false
 false
 ],
 "phenom|careers.zimmerbiomet.com/global/en": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "phenom|careers.zimmerbiomet.com/us/en": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "phenom|jobs.ascension.org/us/en": [
@@ -13016,7 +13016,7 @@ false
 false
 ],
 "rippling|apexanalytix-careers": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "rippling|ascentt": [
@@ -13040,7 +13040,7 @@ false
 false
 ],
 "rippling|blue-water-autonomy": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "rippling|bonsairoboticsmain": [
@@ -13272,7 +13272,7 @@ false
 false
 ],
 "rippling|forterra": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "rippling|foundation-robotics": [
@@ -13380,7 +13380,7 @@ false
 false
 ],
 "rippling|lightguide": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "rippling|lilac-solutions": [
@@ -13404,7 +13404,7 @@ false
 false
 ],
 "rippling|longshot": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "rippling|loop-careers": [
@@ -13488,7 +13488,7 @@ false
 false
 ],
 "rippling|neurospark": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "rippling|north-cloud": [
@@ -13756,7 +13756,7 @@ false
 false
 ],
 "rippling|veracityinsurance-careers": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "rippling|veryable-careers": [
@@ -13792,7 +13792,7 @@ false
 false
 ],
 "sfrmk|apply.mottmac.com": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "sfrmk|ascendlearning.jobs.hr.cloud.sap": [
@@ -13824,7 +13824,7 @@ false
 false
 ],
 "sfrmk|careers.aflac.com": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "sfrmk|careers.agcocorp.com": [
@@ -13832,7 +13832,7 @@ true
 true
 ],
 "sfrmk|careers.amtrak.com": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "sfrmk|careers.anglogoldashanti.com": [
@@ -13856,7 +13856,7 @@ false
 false
 ],
 "sfrmk|careers.celestica.com": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "sfrmk|careers.chiesi.com": [
@@ -13868,7 +13868,7 @@ true
 false
 ],
 "sfrmk|careers.chsinc.com": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "sfrmk|careers.cintas.com": [
@@ -13892,7 +13892,7 @@ false
 true
 ],
 "sfrmk|careers.essilorluxottica.com": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "sfrmk|careers.fitch.group": [
@@ -13900,7 +13900,7 @@ true
 false
 ],
 "sfrmk|careers.guerbet.com": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "sfrmk|careers.hfsinclair.com": [
@@ -13924,11 +13924,11 @@ false
 false
 ],
 "sfrmk|careers.landisgyr.com": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "sfrmk|careers.leggett.com": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "sfrmk|careers.liebherr.com": [
@@ -13956,7 +13956,7 @@ true
 false
 ],
 "sfrmk|careers.nypa.gov": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "sfrmk|careers.owenscorning.com": [
@@ -13972,7 +13972,7 @@ false
 false
 ],
 "sfrmk|careers.pge.com": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "sfrmk|careers.phillips66.com": [
@@ -13988,7 +13988,7 @@ false
 false
 ],
 "sfrmk|careers.qorvo.com": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "sfrmk|careers.quality-ai.com": [
@@ -14016,7 +14016,7 @@ true
 true
 ],
 "sfrmk|careers.teleflex.com": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "sfrmk|careers.thehersheycompany.com": [
@@ -14032,15 +14032,15 @@ false
 false
 ],
 "sfrmk|careers.westernmidstream.com": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "sfrmk|careers.westinghousenuclear.com": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "sfrmk|careers.yazaki.com": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "sfrmk|colas.jobs.hr.cloud.sap": [
@@ -14048,7 +14048,7 @@ true
 true
 ],
 "sfrmk|corningjobs.corning.com": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "sfrmk|internal-careers.allianz.com": [
@@ -14072,7 +14072,7 @@ false
 true
 ],
 "sfrmk|jobs.aecon.com": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "sfrmk|jobs.ametek.com": [
@@ -14120,7 +14120,7 @@ false
 false
 ],
 "sfrmk|jobs.constellium.com": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "sfrmk|jobs.corbion.com": [
@@ -14172,7 +14172,7 @@ false
 false
 ],
 "sfrmk|jobs.hii-tsd.com": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "sfrmk|jobs.l3harris.com": [
@@ -14184,7 +14184,7 @@ true
 false
 ],
 "sfrmk|jobs.lincolnelectric.com": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "sfrmk|jobs.lincolnfinancial.com": [
@@ -14228,11 +14228,11 @@ false
 false
 ],
 "sfrmk|jobs.paccar.com": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "sfrmk|jobs.precisiondrilling.com": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "sfrmk|jobs.pseg.com": [
@@ -14244,7 +14244,7 @@ false
 false
 ],
 "sfrmk|jobs.schaeffler.com": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "sfrmk|jobs.scotiabank.com": [
@@ -14260,7 +14260,7 @@ false
 false
 ],
 "sfrmk|jobs.ulalaunch.com": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "sfrmk|jobs.xpo.com": [
@@ -14272,7 +14272,7 @@ false
 false
 ],
 "sfrmk|jobsearch.alstom.com": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "sfrmk|komatsu.jobs": [
@@ -14288,7 +14288,7 @@ false
 false
 ],
 "sfrmk|opportunities.lamresearch.com": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "sfrmk|ro.careers.tsmc.com": [
@@ -14296,7 +14296,7 @@ true
 false
 ],
 "sfrmk|seagatecareers.com": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "sfrmk|www.careerprofile.epiroc.com": [
@@ -14304,11 +14304,11 @@ true
 false
 ],
 "sfrmk|www.careers.zurich.com": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "sfrmk|www.jobs.atlascopcogroup.com": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "sfrmk|www.optimumcareers.com": [
@@ -14900,7 +14900,7 @@ false
 false
 ],
 "sr|Keenfinity": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "sr|KelvionHoldingGmbH": [
@@ -14924,7 +14924,7 @@ false
 false
 ],
 "sr|KrgTechnologyInc": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "sr|LGCGroup": [
@@ -15152,7 +15152,7 @@ false
 false
 ],
 "sr|RESPECInc": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "sr|RRDonnelley": [
@@ -15192,7 +15192,7 @@ false
 false
 ],
 "sr|RenesasElectronics": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "sr|Resultant": [
@@ -15288,11 +15288,11 @@ false
 false
 ],
 "sr|SmithsGroup2": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "sr|Socotec": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "sr|SoftpathSystemLLC": [
@@ -15300,7 +15300,7 @@ true
 false
 ],
 "sr|Solidigm": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "sr|SonsoftInc": [
@@ -15356,7 +15356,7 @@ false
 false
 ],
 "sr|SyngentaGroup": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "sr|TBD20261012CrownInnovationsInc": [
@@ -17476,7 +17476,7 @@ false
 false
 ],
 "wd|copart.wd12.myworkdayjobs.com|copart|copart": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "wd|copeland.wd5.myworkdayjobs.com|copeland|copeland_external_careers_page": [
@@ -17980,7 +17980,7 @@ false
 false
 ],
 "wd|energytransfer.wd503.myworkdayjobs.com|energytransfer|ET": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "wd|energytransfer.wd503.myworkdayjobs.com|energytransfer|sunoco": [
@@ -18120,7 +18120,7 @@ false
 false
 ],
 "wd|expedia.wd108.myworkdayjobs.com|expedia|private": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "wd|expedia.wd108.myworkdayjobs.com|expedia|search": [
@@ -18244,7 +18244,7 @@ false
 false
 ],
 "wd|fireflyspace.wd115.myworkdayjobs.com|fireflyspace|firefly": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "wd|firstam.wd1.myworkdayjobs.com|firstam|firstamericancareers": [
@@ -19584,7 +19584,7 @@ false
 false
 ],
 "wd|lbwl.wd12.myworkdayjobs.com|lbwl|BWLCareers": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "wd|learfield.wd5.myworkdayjobs.com|learfield|Learfield": [
@@ -19868,7 +19868,7 @@ false
 false
 ],
 "wd|marmon.wd501.myworkdayjobs.com|marmon|Marmon_Internships": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "wd|marmon.wd501.myworkdayjobs.com|marmon|Marmon_MSIP_Internships": [
@@ -21036,7 +21036,7 @@ false
 false
 ],
 "wd|prim.wd108.myworkdayjobs.com|prim|Primoris": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "wd|primerica.wd1.myworkdayjobs.com|primerica|pri": [
@@ -21156,7 +21156,7 @@ false
 false
 ],
 "wd|qnity.wd503.myworkdayjobs.com|qnity|Jobs": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "wd|qtsdatacenters.wd5.myworkdayjobs.com|qtsdatacenters|qts": [
@@ -21184,7 +21184,7 @@ false
 false
 ],
 "wd|radiancetech.wd12.myworkdayjobs.com|radiancetech|Radiance_External": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "wd|radiosystemscorporation.wd501.myworkdayjobs.com|radiosystemscorporation|psbcareers": [
@@ -21396,7 +21396,7 @@ true
 false
 ],
 "wd|ritehite.wd12.myworkdayjobs.com|ritehite|RHH": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "wd|rjet.wd108.myworkdayjobs.com|rjet|External_Career_Site": [
@@ -22064,7 +22064,7 @@ false
 false
 ],
 "wd|takeda.wd502.myworkdayjobs.com|takeda|external": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "wd|talentmanagementsolution.wd3.myworkdayjobs.com|talentmanagementsolution|JonasSoftwareCanada": [
@@ -22336,7 +22336,7 @@ false
 false
 ],
 "wd|tp.wd107.myworkdayjobs.com|tp|TP-ICAP": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "wd|tplink.wd503.myworkdayjobs.com|tplink|External": [
@@ -22440,7 +22440,7 @@ false
 true
 ],
 "wd|tsc.wd12.myworkdayjobs.com|tsc|TSC-Careers": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "wd|tsys.wd1.myworkdayjobs.com|tsys|tsys": [
@@ -22448,7 +22448,7 @@ true
 false
 ],
 "wd|tt.wd503.myworkdayjobs.com|tt|thorntontomasetti": [
-"2026-12-26T18:00+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "wd|ttc.wd1.myworkdayjobs.com|ttc|Toro_External_Careers": [
@@ -22716,7 +22716,7 @@ false
 false
 ],
 "wd|vantive.wd108.myworkdayjobs.com|vantive|Vantive": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "wd|vareximaging.wd103.myworkdayjobs.com|vareximaging|External_Career_Site": [
@@ -22936,7 +22936,7 @@ false
 false
 ],
 "wd|wd1.myworkdaysite.com|imeg|Imeg_Careers": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "wd|wd1.myworkdaysite.com|octa|OCTA_Careers": [
@@ -23008,7 +23008,7 @@ false
 false
 ],
 "wd|wd3.myworkdaysite.com|magna|Magna": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "wd|wd3.myworkdaysite.com|mdlz|External": [
@@ -23040,7 +23040,7 @@ false
 false
 ],
 "wd|wd5.myworkdaysite.com|microchiphr|External": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "wd|wd5.myworkdaysite.com|oatey|Oatey_External_": [
@@ -23148,7 +23148,7 @@ false
 false
 ],
 "wd|wisk.wd108.myworkdayjobs.com|wisk|Wisk_Careers": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 false
 ],
 "wd|withum.wd108.myworkdayjobs.com|withum|CR_Career_Site": [
@@ -23272,7 +23272,7 @@ false
 false
 ],
 "wd|zekelman.wd12.myworkdayjobs.com|zekelman|Careers": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "wd|zendesk.wd1.myworkdayjobs.com|zendesk|zendesk": [
@@ -23412,7 +23412,7 @@ false
 false
 ],
 "workable|blueprint-health": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "workable|bmlltech": [
@@ -23612,7 +23612,7 @@ false
 false
 ],
 "workable|evolv-technology": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "workable|executive-title-agency": [
@@ -23696,7 +23696,7 @@ false
 false
 ],
 "workable|geoprobe": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "workable|get-career-site": [
@@ -23752,7 +23752,7 @@ false
 false
 ],
 "workable|infleqtion": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "workable|informed-solutions": [
@@ -23864,7 +23864,7 @@ false
 false
 ],
 "workable|msr-fsr": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "workable|multimediallc": [
@@ -23920,7 +23920,7 @@ false
 false
 ],
 "workable|oceancomm": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "workable|ohm-advisors": [
@@ -23972,7 +23972,7 @@ false
 false
 ],
 "workable|pgtek": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "workable|phoenix-software": [
@@ -24048,7 +24048,7 @@ false
 false
 ],
 "workable|red-rabbit-robotics": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "workable|resource-innovations": [
@@ -24080,7 +24080,7 @@ false
 false
 ],
 "workable|saalex": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "workable|scitec": [
@@ -24144,7 +24144,7 @@ false
 false
 ],
 "workable|sorting-robotics": [
-"2026-12-26T18:30+00:00",
+"2026-12-26T19:00+00:00",
 true
 ],
 "workable|ssci": [
